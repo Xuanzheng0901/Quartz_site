@@ -204,11 +204,12 @@ curl.exe -x http://127.0.0.1:7890 -o NUL -sS -w "%{http_code}" https://www.googl
 
 ## 怎么确认有没有花钱？
 
-跑几个小时到几天, 然后可以看GCP给的赠金有没有减少, 如果有减少就查一下哪里配置没对上。
+- 跑几个小时到几天, 然后可以看GCP给的赠金有没有减少, 如果有减少就查一下哪里配置没对上。
 
-启用了 [BigQuery 标准账单导出](https://docs.cloud.google.com/billing/docs/how-to/export-data-bigquery-setup) 进入结算界面, 点击左侧账单导出, 启用标准使用费用导出即可
+- 另外可以启用 [BigQuery 标准账单导出](https://docs.cloud.google.com/billing/docs/how-to/export-data-bigquery-setup) 并使用命令行导出。进入结算界面, 点击左侧账单导出, 启用标准使用费用导出即可
 ![[杂七杂八的笔记/assets/在 GCP 免费层搭建 sing-box 双协议服务器-3.png]]
 
+开启后等待一段时间(可能几个小时到几天)让账单同步, 就可以在命令行导出账单详细信息了。
 ## 笔记关联
 
 - [[杂七杂八的笔记/代理运行时序|代理运行时序]]
